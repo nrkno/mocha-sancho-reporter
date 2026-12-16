@@ -1,10 +1,10 @@
 {
   "name": "mocha-sancho-reporter",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "description": "A mocha report that creates a HTML report with included system output.",
   "repository": {
     "type": "git",
-    "url": "https://github.com/reinseth/mocha-sancho-reporter"
+    "url": "https://github.com/nrkno/mocha-sancho-reporter"
   },
   "main": "index.js",
   "scripts": {

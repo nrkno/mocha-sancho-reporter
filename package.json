@@ -1,10 +1,10 @@
 {
   "name": "mocha-sancho-reporter",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "description": "A mocha report that creates a HTML report with included system output.",
   "repository": {
     "type": "git",
-    "url": "https://github.com/reinseth/mocha-sancho-reporter"
+    "url": "https://github.com/nrkno/mocha-sancho-reporter"
   },
   "main": "index.js",
   "scripts": {
@@ -19,12 +19,12 @@
   "author": "Gunnar André Reinseth",
   "license": "ISC",
   "dependencies": {
-    "lodash": "^4.5.1",
-    "mkdirp": "^0.5.1",
-    "mocha": "^2.0.0"
+    "lodash": "^4.18.1",
+    "mkdirp": "^3.0.1",
+    "mocha": "^12.0.3"
   },
   "devDependencies": {
-    "jshint": "^2.9.1"
+    "jshint": "^2.13.6"
   },
   "keywords": [
     "mocha",
